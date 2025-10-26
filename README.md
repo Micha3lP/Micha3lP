@@ -83,13 +83,3 @@
 📧 **Correo:** [m.panch3s.social@gmail.com](mailto:m.panch3s.social@gmail.com)  
 📱 **Teléfono:** [+593 96 756 9418](tel:+593967569418)  
 📍 **Ubicación:** Guayaquil, Ecuador  
-
----
-
-### 🌐 Redes Sociales
-
-<p align="center">
-  <a href="https://github.com" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:m.panch3s.social@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
-</p>
